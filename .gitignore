@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+lib/
+
+# Solidity build outputs
+artifacts/
+cache/
+out/
+broadcast/
+typechain-types/
+
+# Coverage and test output
+coverage/
+coverage.json
+.gas-snapshot
+
+# Local environment and wallet secrets
+.env
+.env.*
+!.env.example
+secrets.*
+.secrets/
+*.secret
+*.secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*id_rsa*
+*id_ed25519*
+**/keystore/
+*.mnemonic
+*.seed
+
+# Logs and local tool state
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+notes.md
+
+# Confidential audit material
+hackenAudit.pdf
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.code-workspace
+.history/
+.DS_Store
+Thumbs.db
+*~
